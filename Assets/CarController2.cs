@@ -91,7 +91,7 @@ public class CarController2 : MonoBehaviour
             {
                 CarPrefab.GetComponent<SpriteRenderer>().sprite = RacingCar14; // CarPrefab의 SpriteRenderer 컴포넌트에 RacingCar14 스프라이트를 적용한다.
             }
-            else if (random == 15) //만약 random값이 15면
+            else if (random == 15) //만약 random값이 15이면
             {
                 CarPrefab.GetComponent<SpriteRenderer>().sprite = RacingCar15; // CarPrefab의 SpriteRenderer 컴포넌트에 RacingCar15 스프라이트를 적용한다.
             }
