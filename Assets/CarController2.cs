@@ -107,7 +107,7 @@ public class CarController2 : MonoBehaviour
             {
                 CarPrefab.GetComponent<SpriteRenderer>().sprite = RacingCar18;
             }
-            else if (random == 19)
+            else if (random == 19) //만약 random값이 19이면
             {
                 CarPrefab.GetComponent<SpriteRenderer>().sprite = RacingCar19;
             }
